@@ -25,8 +25,8 @@ export const PORTRAIT_STYLES = [
   },
   {
     id: "laptop",
-    name: "Laptop mockup",
-    description: "A 3D laptop showing the photo in a code editor, with floating code chips.",
+    name: "3D Studio Desk",
+    description: "Floating 3D workstation with dual monitors, gaming chair, PC tower, and animated developer.",
   },
   {
     id: "depth",
